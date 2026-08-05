@@ -1,0 +1,23 @@
+{
+  "checkpoint": "/root/autodl-tmp/RWKV-UNet-dinov3-convnext-hybrid/outputs/rwkvdinocnx_tiny_CBAS512/exp1_pretrain_epo100_bs8_lr0.001_512_fzdino_dinopt_hybrid_psaa_skip_s42/epoch_99.pth",
+  "confusion_matrix": [
+    [
+      73141619,
+      601729
+    ],
+    [
+      902450,
+      11337434
+    ]
+  ],
+  "mIoU": 0.9313579654873019,
+  "Overall Acc": 0.9825061356149069,
+  "Mean Class Acc": 0.9590549764068075,
+  "mDice": 0.9638059944477589,
+  "BG IoU": 0.9798491135428682,
+  "FG IoU": 0.8828668174317355,
+  "BG Acc": 0.9918402267279756,
+  "FG Acc": 0.9262697260856394,
+  "BG Dice": 0.9898220090009422,
+  "FG Dice": 0.9377899798945757
+}

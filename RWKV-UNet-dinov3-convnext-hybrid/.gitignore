@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+dist/
+build/
+.venv/
+venv/
+.env
+
+# 本地 wheel 包（勿上传）
+torch_wheels/
+*.whl
+
+# 训练产物
+outputs/
+test_log/
+compare_experiments/logs/
+compare_experiments/results/
+*.out
+*.pid
+*.log
+
+# 模型权重与 checkpoint
+*.pth
+*.pt
+*.ckpt
+last_ckpts/
+
+# 数据（保留 compare_experiments/datasets/ 下的代码）
+/data/
+/datasets/
+*.zip
+
+# 预测与可视化输出
+predictions/
+qualitative_predictions/
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+*~
+
+# 系统与 AutoDL
+.autodl/
+.DS_Store

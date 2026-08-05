@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+dist/
+build/
+.venv/
+venv/
+.env
+
+# 本地 wheel 包（勿上传）
+torch_wheels/
+*.whl
+
+# 训练产物
+outputs/
+runs/
+test_log/
+logs/
+compare_experiments/logs/
+compare_experiments/results/
+*.out
+*.pid
+*.log
+
+# 模型权重与 checkpoint
+*.pth
+*.pt
+*.ckpt
+last_ckpts/
+
+# 数据集（根目录）
+/EU_BA/
+/CBAS/
+/data/
+
+# 压缩包
+*.zip
+
+# 预测与可视化输出
+predictions/
+qualitative_predictions/
+
+# 论文投稿打包（含大量附件，按需取消注释以纳入版本控制）
+# tgrs_phase7_final_package/
+
+# IDE / 编辑器
+.vscode/
+.idea/
+.codex/
+*.swp
+*~
+
+# 系统与 AutoDL
+.autodl/
+.DS_Store
+
+# 嵌套 git 仓库（避免 submodule 冲突；若需纳入请删除此行）
+academic-research-skills/

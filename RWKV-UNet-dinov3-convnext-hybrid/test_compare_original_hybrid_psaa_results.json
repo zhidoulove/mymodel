@@ -1,0 +1,74 @@
+[
+  {
+    "name": "original_rwkv_unet",
+    "checkpoint": "/root/autodl-tmp/RWKV-UNet-main/outputs/rwkvCBAS512/exp1_pretrain_epo100_bs8_lr0.001_512/epoch_99.pth",
+    "confusion_matrix": [
+      [
+        73067394,
+        675954
+      ],
+      [
+        1092173,
+        11147711
+      ]
+    ],
+    "mIoU": 0.9197385621268666,
+    "Overall Acc": 0.979436374292141,
+    "Mean Class Acc": 0.9508015146763718,
+    "mDice": 0.9572839772879819,
+    "BG IoU": 0.9763731584096275,
+    "FG IoU": 0.8631039658441055,
+    "BG Acc": 0.9908336952642833,
+    "FG Acc": 0.9107693340884603,
+    "BG Dice": 0.9880453539404548,
+    "FG Dice": 0.926522600635509
+  },
+  {
+    "name": "hybrid_rwkv_no_psaa",
+    "checkpoint": "/root/autodl-tmp/RWKV-UNet-dinov3-convnext-hybrid/outputs/rwkvdinocnx_tiny_CBAS512/exp1_pretrain_epo100_bs8_lr0.001_512_fzdino_dinopt/epoch_99.pth",
+    "confusion_matrix": [
+      [
+        73255306,
+        488042
+      ],
+      [
+        1072990,
+        11166894
+      ]
+    ],
+    "mIoU": 0.9282444632788098,
+    "Overall Acc": 0.9818449252989234,
+    "Mean Class Acc": 0.9528592359639743,
+    "mDice": 0.9620641420928142,
+    "BG IoU": 0.9791351455881201,
+    "FG IoU": 0.8773537809694997,
+    "BG Acc": 0.9933818844243416,
+    "FG Acc": 0.912336587503607,
+    "BG Dice": 0.9894575898677805,
+    "FG Dice": 0.934670694317848
+  },
+  {
+    "name": "hybrid_psaa_skip",
+    "checkpoint": "/root/autodl-tmp/RWKV-UNet-dinov3-convnext-hybrid/outputs/rwkvdinocnx_tiny_CBAS512/exp1_pretrain_epo100_bs8_lr0.001_512_fzdino_dinopt_hybrid_psaa_skip/epoch_99.pth",
+    "confusion_matrix": [
+      [
+        73228748,
+        514600
+      ],
+      [
+        777934,
+        11461950
+      ]
+    ],
+    "mIoU": 0.9406579645462398,
+    "Overall Acc": 0.9849676039160752,
+    "Mean Class Acc": 0.9647322208897129,
+    "mDice": 0.9689388184085814,
+    "BG IoU": 0.9826555050408284,
+    "FG IoU": 0.8986604240516511,
+    "BG Acc": 0.9930217434662717,
+    "FG Acc": 0.936442698313154,
+    "BG Dice": 0.991251886717045,
+    "FG Dice": 0.946625750100118
+  }
+]
